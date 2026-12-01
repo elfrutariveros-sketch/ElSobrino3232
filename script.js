@@ -1,11 +1,9 @@
-/* ===== BASE DE DATOS (tablas: productos, pedidos, fans) ===== */
 const DB={
   get(t){try{return JSON.parse(localStorage.getItem('s3232_'+t))||[]}catch(e){return []}},
   add(t,r){const a=DB.get(t);r.id=a.length+1;r.fecha=new Date().toISOString();a.push(r);
     try{localStorage.setItem('s3232_'+t,JSON.stringify(a))}catch(e){}return r}
 };
 
-/* TABLA productos — foto: pon la ruta de tu imagen real (ej. "img/campera1.jpg") para reemplazar el dibujo */
 const PRODUCTOS=[
  {id:1,tipo:'remera',nombre:'Remera Camo Celeste 3232',precio:16000,color:'#0b0f1f',tinta:'#a9c8ff',texto:'ESTILO 3232',sub:'EL SOBRINO',foto:'img/merch-1.jpg'},
  {id:2,tipo:'remera',nombre:'Remera Camo Violeta 3279',precio:18000,color:'#10206b',tinta:'#dbe9ff',texto:'3279',sub:'ESTILO 3279',foto:'img/merch-2.jpg'},
@@ -19,7 +17,6 @@ const PRODUCTOS=[
 const $=id=>document.getElementById(id);
 const money=n=>'$'+n.toLocaleString('es-AR');
 
-/* Dibujos generados (SVG) */
 function dibujo(p){
   const forma={
     remera:'M60 30 L90 14 Q120 36 150 14 L180 30 L208 72 L180 88 L170 72 L170 205 L70 205 L70 72 L60 88 L32 72 Z',
@@ -39,14 +36,11 @@ function dibujo(p){
 }
 
 
-/* Foto real de la prenda (ya estampada en img/merch-N.jpg). Si no existe, usa el dibujo. */
 function foto(p){
   return `<div class="ph"><img src="${p.foto}" alt="${p.nombre}" onerror="this.parentNode.outerHTML=dibujo(PRODUCTOS[${p.id-1}])"></div>`;
 }
 
-/* Tienda */
 let carrito=[];
-/* Las tarjetas de merch están escritas en index.html (sección Merch) */
 
 document.addEventListener('click',e=>{
   const a=e.target.dataset.add;
@@ -66,13 +60,12 @@ $('pOk').onclick=()=>{
   $('pMsg').textContent='';$('dResumen').textContent=carrito.length+' producto(s) · Total '+money(tot());dPago.showModal();
 };
 $('fCerrar').onclick=()=>dPago.close();
-$('fPagar').onclick=()=>{ /* acepta cualquier dato; la tarjeta NO se guarda */
+$('fPagar').onclick=()=>{
   const r=DB.add('pedidos',{nombre:$('fNombre').value,email:$('fEmail').value,direccion:$('fDir').value,items:carrito,total:tot(),estado:'pagado'});
   dPago.close();['fNombre','fEmail','fDir','fTarj','fVenc','fCvv'].forEach(i=>$(i).value='');
   $('pMsg').textContent='¡Compra confirmada! Tu pedido es el #'+r.id+'.';carrito=[];pinta();
 };
 
-/* Botón de arrepentimiento */
 const pasos=n=>['aPaso1','aPaso2','aPaso3'].forEach((id,i)=>$(id).hidden=i!==n-1);
 document.querySelectorAll('.btn-arr').forEach(b=>b.onclick=e=>{
   e.preventDefault();
@@ -100,7 +93,6 @@ $('cOk').onclick=()=>{
   DB.add('fans',{nombre:n,email:m});$('cMsg').textContent='Listo, ya sos parte del Club 3232.';
 };
 
-/* Panel #admin */
 function admin(){
   const on=location.hash==='#admin';$('admin').style.display=on?'block':'none';
   if(on)$('aVista').textContent=JSON.stringify({productos:PRODUCTOS,pedidos:DB.get('pedidos'),fans:DB.get('fans'),arrepentimientos:DB.get('arrepentimientos')},null,2);

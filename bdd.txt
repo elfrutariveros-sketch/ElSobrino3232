@@ -1,6 +1,3 @@
--- Base de datos: El Sobrino 3232 (compatible con MariaDB y MySQL)
--- Importar:  mysql -u root -p < base-de-datos.sql
-
 CREATE DATABASE IF NOT EXISTS sobrino3232
   CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE sobrino3232;
@@ -15,7 +12,7 @@ CREATE TABLE productos (
   id      INT UNSIGNED NOT NULL AUTO_INCREMENT,
   tipo    ENUM('remera','campera','pantalon') NOT NULL,
   nombre  VARCHAR(100) NOT NULL,
-  precio  INT UNSIGNED NOT NULL,          -- pesos argentinos
+  precio  INT UNSIGNED NOT NULL,
   foto    VARCHAR(255) DEFAULT NULL,
   PRIMARY KEY (id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
