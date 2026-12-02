@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Términos y Condiciones | el sobrino3232</title>
+    
+    <style>
+        /* Estilo limpio, centrado y angosto tipo Gemini */
+        :root {
+            --bg-main: #131314;
+            --surface-pill: #1e1f20;
+            --surface-hover: #2d2e30;
+            --text-primary: #e3e3e3;
+            --text-secondary: #c4c7c5;
+            --text-muted: #8e918f;
+            --accent: #a8c7fa;
+            --border-subtle: #333537;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Google Sans', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-primary);
+            line-height: 1.75;
+            font-size: 16px;
+            padding: 3.5rem 1.5rem 5rem;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* Columna central angosta */
+        .gemini-wrapper {
+            width: 100%;
+            max-width: 720px;
+        }
+
+        /* Encabezado */
+        header {
+            margin-bottom: 2.25rem;
+        }
+
+        .badge {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            color: var(--accent);
+            background-color: rgba(168, 199, 250, 0.12);
+            padding: 0.3rem 0.75rem;
+            border-radius: 999px;
+            margin-bottom: 1rem;
+        }
+
+        header h1 {
+            font-size: 2.1rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            line-height: 1.25;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+        }
+
+        .last-updated {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        .intro {
+            font-size: 1.03rem;
+            color: var(--text-secondary);
+            margin-bottom: 2.5rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        /* Índice estilo chips/pills */
+        .toc {
+            margin-bottom: 3rem;
+        }
+
+        .toc-label {
+            font-size: 0.8rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            margin-bottom: 0.85rem;
+            display: block;
+        }
+
+        .toc-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .toc-pills a {
+            background-color: var(--surface-pill);
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.85rem;
+            padding: 0.45rem 0.9rem;
+            border-radius: 999px;
+            border: 1px solid var(--border-subtle);
+            transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+        }
+
+        .toc-pills a:hover {
+            background-color: var(--surface-hover);
+            color: #ffffff;
+            border-color: #4a4d50;
+        }
+
+        /* Bloques de contenido */
+        section {
+            margin-bottom: 2.75rem;
+            scroll-margin-top: 2rem;
+        }
+
+        section h2 {
+            font-size: 1.28rem;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 0.85rem;
+            letter-spacing: -0.01em;
+        }
+
+        section p {
+            color: var(--text-secondary);
+            margin-bottom: 1rem;
+        }
+
+        section ul {
+            margin-left: 1.25rem;
+            margin-bottom: 1rem;
+            color: var(--text-secondary);
+        }
+
+        section li {
+            margin-bottom: 0.65rem;
+            padding-left: 0.35rem;
+        }
+
+        section li::marker {
+            color: var(--accent);
+        }
+
+        strong {
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        /* Tarjeta sutil para devoluciones */
+        .callout-card {
+            background-color: var(--surface-pill);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 1.25rem 1.5rem;
+            margin-top: 1.25rem;
+        }
+
+        .callout-card p {
+            font-size: 0.94rem;
+            margin-bottom: 0.9rem;
+        }
+
+        .btn-arrepentimiento {
+            display: inline-flex;
+            align-items: center;
+            background-color: var(--accent);
+            color: #062e6f;
+            font-weight: 600;
+            font-size: 0.88rem;
+            text-decoration: none;
+            padding: 0.55rem 1.15rem;
+            border-radius: 999px;
+            transition: opacity 0.2s;
+        }
+
+        .btn-arrepentimiento:hover {
+            opacity: 0.9;
+        }
+
+        /* Pie de página */
+        footer {
+            margin-top: 4rem;
+            padding-top: 1.75rem;
+            border-top: 1px solid var(--border-subtle);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 0.86rem;
+            color: var(--text-muted);
+        }
+
+        footer a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 2rem 1.15rem 3.5rem;
+            }
+            header h1 {
+                font-size: 1.65rem;
+            }
+            footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="gemini-wrapper">
+        <header>
+            <span class="badge">Documento Legal</span>
+            <h1>Términos y Condiciones de Uso – el sobrino3232</h1>
+            <p class="last-updated">Última actualización: 17 de noviembre de 2026</p>
+        </header>
+
+        <div class="intro">
+            <p>Bienvenido al sitio web oficial de <strong>el sobrino3232</strong> (en adelante, "el Sitio"), operado por <strong>[Tu Nombre o Razón Social / Representación del artista]</strong> (en adelante, "el Titular"). Al navegar por este Sitio, reproducir su contenido, adquirir <em>merchandising</em> o acceder a información sobre <em>tours</em>, aceptas quedar vinculado por los siguientes Términos y Condiciones. Si no estás de acuerdo con alguna de estas disposiciones, te pedimos que te abstengas de utilizar el Sitio.</p>
+        </div>
+
+        <nav class="toc" aria-label="Navegación rápida">
+            <span class="toc-label">Secciones</span>
+            <div class="toc-pills">
+                <a href="#objeto">1. Objeto</a>
+                <a href="#propiedad">2. Propiedad Intelectual</a>
+                <a href="#tienda">3. Tienda y Merch</a>
+                <a href="#tours">4. Tours y Entradas</a>
+                <a href="#noticias">5. Noticias e Historias</a>
+                <a href="#conducta">6. Conducta</a>
+                <a href="#terceros">7. Terceros</a>
+                <a href="#responsabilidad">8. Responsabilidad</a>
+                <a href="#modificaciones">9. Modificaciones</a>
+                <a href="#jurisdiccion">10. Contacto</a>
+            </div>
+        </nav>
+
+        <section id="objeto">
+            <h2>1. Objeto del Sitio</h2>
+            <p>El Sitio funciona como plataforma oficial de difusión y comercio electrónico de <strong>el sobrino3232</strong>, ofreciendo acceso a:</p>
+            <ul>
+                <li><strong>Contenido artístico y editorial:</strong> Canciones, adelantos musicales, historias, crónicas, noticias y catálogo audiovisual.</li>
+                <li><strong>Tienda oficial (<em>Merch</em>):</strong> Venta de indumentaria, accesorios, ediciones físicas y artículos oficiales.</li>
+                <li><strong>Agenda y <em>Tours</em>:</strong> Información sobre giras, fechas de presentación, venta directa o enlaces a ticketeras oficiales.</li>
+            </ul>
+        </section>
+
+        <section id="propiedad">
+            <h2>2. Propiedad Intelectual (Canciones, Historias y Catálogo)</h2>
+            <p>Todo el material disponible en el Sitio —incluyendo, sin limitación, composiciones musicales, grabaciones sonoras (fonogramas), letras, historias, artículos, noticias, fotografías, diseños de <em>merchandising</em>, logotipos y el nombre artístico <strong>el sobrino3232</strong>— se encuentra protegido por las leyes de Propiedad Intelectual y Derechos de Autor.</p>
+            <ul>
+                <li><strong>Uso permitido:</strong> Se autoriza exclusivamente la reproducción y visualización personal y no comercial del catálogo, canciones e historias dentro del Sitio.</li>
+                <li><strong>Prohibiciones:</strong> Queda estrictamente prohibida la descarga no autorizada, copia, distribución, sincronización en proyectos de terceros, modificación o explotación comercial de las canciones, textos o diseños sin autorización expresa y por escrito del Titular.</li>
+            </ul>
+        </section>
+
+        <section id="tienda">
+            <h2>3. Tienda Oficial y Venta de <em>Merchandising</em></h2>
+            <p>Las compras de productos físicos realizadas a través de la sección de <em>Merch</em> se rigen por las siguientes condiciones:</p>
+            <ul>
+                <li><strong>Disponibilidad y precios:</strong> Los productos del catálogo están sujetos a disponibilidad de <em>stock</em>. Los precios se expresan en <strong>[Pesos Argentinos (ARS)]</strong> e incluyen los impuestos aplicables, salvo que se detalle lo contrario antes de finalizar la compra. Los costos de envío se calcularán e informarán antes de confirmar el pago.</li>
+                <li><strong>Envíos y entregas:</strong> Los plazos de entrega son estimados y dependen del operador logístico seleccionado. El usuario es responsable de ingresar correctamente los datos de domicilio y recepción.</li>
+                <li><strong>Derecho de arrepentimiento y cambios (Ley 24.240):</strong> En cumplimiento con la normativa de Defensa del Consumidor en Argentina, el comprador tiene derecho a revocar la compra de productos adquiridos online dentro de los <strong>10 días corridos</strong> contados desde la recepción del pedido, sin expresión de causa y sin costo de devolución, siempre que el producto se encuentre sin uso, en perfectas condiciones y con su embalaje original.</li>
+            </ul>
+            <div class="callout-card">
+                <p><strong>Gestión de devoluciones:</strong> Para solicitar la revocación de una compra o gestionar cambios por talle o falla, podés utilizar nuestro botón oficial o escribir a <strong>[correo@elsobrino3232.com]</strong>.</p>
+                <a href="#boton-arrepentimiento" class="btn-arrepentimiento">Botón de Arrepentimiento</a>
+            </div>
+        </section>
+
+        <section id="tours">
+            <h2>4. Tours, Eventos y Entradas</h2>
+            <ul>
+                <li><strong>Información de fechas:</strong> El calendario de <em>tours</em> y presentaciones publicado en el Sitio tiene carácter informativo y puede estar sujeto a reprogramaciones, cambios de recinto o cancelaciones por razones logísticas, climáticas o de fuerza mayor.</li>
+                <li><strong>Venta de entradas:</strong> Cuando el Sitio redirija a plataformas externas de venta de entradas (ticketeras), la transacción, emisión de tickets, cargos por servicio y políticas de reembolso estarán regidos exclusivamente por los términos y condiciones de dicha plataforma tercera.</li>
+            </ul>
+        </section>
+
+        <section id="noticias">
+            <h2>5. Noticias, Historias y Opiniones</h2>
+            <p>Las noticias, crónicas e historias publicadas en el Sitio reflejan expresiones artísticas, relatos o novedades vinculadas al universo de <strong>el sobrino3232</strong>. El Titular se reserva el derecho de editar, actualizar o retirar publicaciones del archivo en cualquier momento sin previo aviso.</p>
+        </section>
+
+        <section id="conducta">
+            <h2>6. Conducta del Usuario</h2>
+            <p>El usuario se compromete a utilizar el Sitio de manera lícita y respetuosa. Queda prohibido:</p>
+            <ul>
+                <li>Realizar compras fraudulentas o utilizar medios de pago sin autorización de su titular.</li>
+                <li>Intentar vulnerar la seguridad del Sitio, realizar <em>scraping</em> masivo del catálogo o interferir con el funcionamiento de los servidores.</li>
+                <li>Reproducir o revender <em>merchandising</em> falsificado utilizando la marca <strong>el sobrino3232</strong>.</li>
+            </ul>
+        </section>
+
+        <section id="terceros">
+            <h2>7. Enlaces y Servicios de Terceros</h2>
+            <p>El Sitio puede integrar reproductores o enlaces hacia plataformas externas (como Spotify, YouTube, Instagram, pasarelas de pago o ticketeras). <strong>el sobrino3232</strong> no controla ni asume responsabilidad por las fallas técnicas, políticas de privacidad o condiciones de uso de dichos servicios externos.</p>
+        </section>
+
+        <section id="responsabilidad">
+            <h2>8. Limitación de Responsabilidad</h2>
+            <p>El Sitio se ofrece "tal cual" y "según disponibilidad". El Titular no garantiza la disponibilidad ininterrumpida del servicio ni la ausencia de errores técnicos momentáneos. En la máxima medida permitida por la legislación aplicable, el Titular no será responsable por daños indirectos derivados del uso o imposibilidad de uso del Sitio.</p>
+        </section>
+
+        <section id="modificaciones">
+            <h2>9. Modificaciones</h2>
+            <p>El Titular podrá actualizar estos Términos y Condiciones en cualquier momento para reflejar cambios en el catálogo, nuevas funciones del Sitio o actualizaciones legales. Las modificaciones entrarán en vigencia desde su publicación en esta página.</p>
+        </section>
+
+        <section id="jurisdiccion">
+            <h2>10. Legislación Aplicable y Contacto</h2>
+            <p>Estos Términos y Condiciones se rigen por las leyes de la <strong>República Argentina</strong>, sometiéndose cualquier controversia a la jurisdicción de los tribunales ordinarios de <strong>[Ciudad/Provincia, ej. Provincia de Buenos Aires]</strong>, sin perjuicio de la competencia que por ley corresponda al domicilio del consumidor en operaciones de compra.</p>
+            <p>Para consultas sobre pedidos de <em>merch</em>, prensa, <em>tours</em> o cuestiones legales, podés contactarnos en: <strong>[correo@elsobrino3232.com]</strong>.</p>
+        </section>
+<!-- PEGÁ TU INFORMACIÓN APARTE ACÁ -->
+        <section id="extra">
+            <h2>11. Título de tu información extra</h2>
+            <p>Acá pegás todo el texto o la información aparte que quieras agregar.</p>
+            <ul>
+                <li>Si querés poner puntos en lista, usás esta línea.</li>
+                <li>Y esta para otro punto más.</li>
+            </ul>
+        </section>
+        <footer>
+            <span>&copy; 2026 <strong>el sobrino3232</strong>. Todos los derechos reservados.</span>
+            <a href="index.html">← Volver al inicio</a>
+        </footer>
+    </main>
+
+</body>
+</html>
